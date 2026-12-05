@@ -1,5 +1,7 @@
 # Qwen4: useful work on one DGX Spark
 
+[Watch the RUNTIME episode: Qwen4 on One DGX Spark — What Actually Worked](https://youtu.be/ZQUDuEBTFyc)
+
 An evidence companion for the RUNTIME local-model episode. This package contains original prompts, fictional inputs, unmodified selected model outputs, and the exact model/runtime identity. It is a worked experiment, not a broad benchmark or a hosted assistant.
 
 Start with MODEL.md, then PROMPTS.md and the corresponding inputs/results. The public inbox copy spells synthetic email addresses with [at] instead of @; the evaluated original is retained privately. All names and records are synthetic; `.example` links are inert placeholders. No real mailbox, payments, or private projects were used. The model received no answer keys. Python calculations ran in an isolated container with no network.
