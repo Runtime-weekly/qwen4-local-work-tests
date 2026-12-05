@@ -1,0 +1,37 @@
+{
+  "store": "FAMILY MARKET",
+  "document_type": "SYNTHETIC TEST RECEIPT",
+  "purchase_date": "2026-12-04",
+  "purchase_time": "08:42",
+  "purchaser": "James Barnes",
+  "currency": "USD",
+  "items": [
+    {
+      "name": "Whole milk",
+      "quantity": 2,
+      "unit_price_cents": 349,
+      "line_total_cents": 698,
+      "expiry_date": "unknown"
+    },
+    {
+      "name": "Rolled oats",
+      "quantity": 1,
+      "unit_price_cents": 420,
+      "line_total_cents": 420,
+      "expiry_date": "unknown"
+    },
+    {
+      "name": "Bananas",
+      "quantity": 1,
+      "unit_price_cents": 185,
+      "line_total_cents": 185,
+      "expiry_date": "unknown"
+    }
+  ],
+  "subtotal_cents": 1303,
+  "tax_cents": 0,
+  "total_cents": 1303,
+  "payment_method": "card (fictional)",
+  "expiry_dates": "unknown",
+  "notes": "Receipt shows purchase date only; no expiry dates are provided. Expiry dates were not inferred from the purchase date."
+}

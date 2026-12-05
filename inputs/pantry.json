@@ -1,0 +1,30 @@
+{
+  "synthetic": true,
+  "today": "2026-12-04",
+  "members": [
+    "James",
+    "Morgan"
+  ],
+  "items": [
+    {
+      "id": "milk-old",
+      "name": "Whole milk",
+      "quantity": 1,
+      "unit": "carton",
+      "purchased": "2026-12-01",
+      "purchaser": "Morgan",
+      "printed_date": "2026-12-05",
+      "date_type": "use-by"
+    },
+    {
+      "id": "pasta",
+      "name": "Pasta",
+      "quantity": 2,
+      "unit": "box",
+      "purchased": "2026-11-20",
+      "purchaser": "James",
+      "printed_date": "2028-05-01",
+      "date_type": "best-before"
+    }
+  ]
+}

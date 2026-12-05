@@ -1,0 +1,9 @@
+po,supplier,item,ordered_qty,unit_cents
+P01,A,USB-C hub,10,2499
+P02,B,Ethernet cable,20,599
+P03,C,SSD enclosure,4,4599
+P04,D,Webcam,3,7999
+P05,A,HDMI cable,8,1299
+P06,E,Laptop stand,6,3499
+P07,F,Keyboard,5,4999
+P08,G,Mouse,7,1999

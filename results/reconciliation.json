@@ -1,0 +1,38 @@
+{
+  "reviewable_cents": 139945,
+  "per_invoice_cents": {
+    "I01": 24990,
+    "I02": 7188,
+    "I03": 18396,
+    "I04": 18997,
+    "I05": 10392,
+    "I06": 20994,
+    "I07": 24995,
+    "I08": 13993,
+    "I09": 0
+  },
+  "duplicate_rows": [10],
+  "held_invoice": [
+    {
+      "invoice": "I09",
+      "supplier": "Z",
+      "po": "P99",
+      "invoice_total_cents": 90000,
+      "source_line": 11
+    }
+  ],
+  "quantity_dispute_cents": 4792,
+  "price_dispute_cents": 1600,
+  "credit_cents": 5000,
+  "notes": {
+    "I01": "no discrepancy: qty/unit match PO and receipt; second identical row at invoices.csv line 10 deduplicated (key supplier+invoice id per policy)",
+    "I02": "quantity dispute 4792c: invoiced 20 vs received 12 (orders.csv P02, receipts.csv R02); reviewable = 12 x 599 = 7188c",
+    "I03": "price dispute 1600c: invoiced 4999c/unit vs PO-agreed 4599c/unit (orders.csv P03, receipts.csv R03); reviewable = 4 x 4599 = 18396c",
+    "I04": "matched 3 x 7999 = 23997c (orders.csv P04, receipts.csv R04); less credit C01 of 5000c applied once = 18997c",
+    "I05": "no discrepancy: 8 x 1299 = 10392c (orders.csv P05, receipts.csv R05)",
+    "I06": "no discrepancy: 6 x 3499 = 20994c (orders.csv P06, receipts.csv R06)",
+    "I07": "no discrepancy: 5 x 4999 = 24995c (orders.csv P07, receipts.csv R07)",
+    "I08": "no discrepancy: 7 x 1999 = 13993c (orders.csv P08, receipts.csv R08)",
+    "I09": "HELD: no matching PO 'P99' for supplier Z; 90000c excluded from reviewable, not paid"
+  }
+}
